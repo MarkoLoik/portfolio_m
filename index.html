@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+      integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/desktop.css" />
+    <link rel="stylesheet" href="css/tablet.css" />
+    <link rel="stylesheet" href="css/mobile.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <a href="index.html" class="header__logo">
+          <span class="header__logo--active">L</span>
+          <span class="header__logo--current">LOIK</span>
+        </a>
+        <input type="checkbox" id="box" />
+        <label for="box" class="burger-label"><span class="span"></span></label>
+        <nav>
+          <ul>
+            <li class="item"><a href="#about" class="link">About Me</a></li>
+            <li class="item"><a href="#skills" class="link">Skills</a></li>
+            <li class="item"><a href="" class="link">Service</a></li>
+            <li class="item"><a href="" class="link">Portfolio</a></li>
+            <li class="item"><a href="#reviews" class="link">Reviews</a></li>
+            <li class="item"><a href="#contacts" class="link">Contacts</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main>
+        <section class="hero">
+          <div class="hero__box">
+            <h1 class="hero__title">
+              Hello my name is Marko, i'm FRONT END DEVELOPER
+            </h1>
+            <button class="hero__btn"><a href="https://www.canva.com/design/DAHAd7rfqQk/seBnMSgpPTvoKIpzx9J1tA/edit?utm_content=DAHAd7rfqQk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">Download CV</a> </button>
+          </div>
+          <div class="hero__block">
+            <img src="img/I am.png" alt="user" class="hero__img" />
+          </div>
+        </section>
+        <section class="about" id="about">
+          <h2 class="about__title">About Me</h2>
+          <p class="about__text">
+            Hello all, my name is Marko. I’m from Lviv, and i’m working for the
+            famous company and focus on frontend development. I am disciplined,
+            responsible, and always eager to improve my skills. I value
+            structured thinking, continuous growth, and high-quality work
+          </p>
+        </section>
+        <section class="softskills" id="skills">
+          <h2 class="softskills__title">Soft Skills</h2>
+          <div class="softskills__box">
+            <div class="softskills__block">Comunication</div>
+            <div class="softskills__block">Independence</div>
+            <div class="softskills__block">Critical Mentality</div>
+            <div class="softskills__block">Mentality</div>
+          </div>
+        </section>
+        <section class="hardskills">
+          <h2 class="hardskills__title">Hard Skills</h2>
+          <div class="hardskills__box">
+            <img src="img/earth.png" alt="" class="img__image" />
+            <div class="hardskills__wrapp">
+              <div class="HTML">
+                <div class="div__HTML">HTML</div>
+              </div>
+
+              <div class="CSS">
+                <div class="div__CSS">CSS</div>
+              </div>
+              <div class="FIGMA">
+                <div class="div__FIGMA">FIGMA</div>
+              </div>
+              <div class="JS">
+                <div class="div__JS">JS</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="project">
+          <h2 class="project__title" >My Projects</h2>
+          <div class="project__wrapp">
+            <div class="project__info">
+              <img src="img/project1.png" alt="" class="img__section" />
+              <h3 class="project__subtitle"><a href="https://markoloik.github.io/projects/">Gadget Galaxy</a></h3>
+              <p class="project__text">
+                A small site with tech: Apple Watch, laptop, AirPods, VR
+                glasses. Implemented product cards and general catalog
+                structure. Focused on clean look and user-friendliness.
+              </p>
+            </div>
+            <div class="project__info">
+              <img src="img/project2.png" alt="" class="img__section" />
+              <h3 class="project__subtitle"><a href="https://markoloik.github.io/project/">Contact Me</a></h3>
+              <p class="project__text">
+                A page with a registration and feedback form. There are fields:
+                First Name, Last Name, Number, Email. Worked on the correct
+                layout, element placement, and adaptability
+              </p>
+            </div>
+            <div class="project__info">
+              <img src="img/project4.png" alt="" class="img__section" />
+              <h3 class="project__subtitle"><a href="https://markoloik.github.io/-/">Archetips</a></h3>
+              <p class="project__text">
+                A project about personality archetypes. I created a page about
+                the Sage archetype — describing its character, thinking, and
+                values. The main focus was on structure, readability, and neat
+                layout.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="form">
+          <h2 class="form__title" id="reviews">Send me a message</h2>
+          <form>
+            <div class="form__box">
+              <label class="form__label" for="text">
+                User Name
+                <input type="text" name="text" id="text" class="name" />
+              </label>
+
+              <label class="form__label" for="number">
+                Number
+                <input type="number" name="number" id="number" class="number" />
+              </label>
+            </div>
+            <label class="form__label" for="text">
+              Your Message
+              <input class="mes" type="text" name="" id="text" class="text" />
+            </label>
+
+            <button class="button__email">Send</button>
+          </form>
+        </section>
+      </main>
+      <footer id="contacts">
+        <img src="img/insta.png" alt="" class="img__footer" />
+        <img src="img/telega.png" alt="" class="img__footer" />
+        <img src="img/face.png" alt="" class="img__footer" />
+        
+      </footer>
+    </div>
+  </body>
+</html>
